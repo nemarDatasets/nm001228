@@ -11,7 +11,7 @@ This NEMAR BIDS-EMG release includes all 40 recorded participants (`sub-01` thro
 ## Acquisition and Conversion Details
 
 - **Hardware**: 4-channel `BIOPAC MP36` data acquisition unit (`SamplingFrequency = 2000 Hz`, `PowerLineFrequency = 50 Hz`, `±10 mV` range) with `SS2LB` shielded bipolar leads and disposable 3M Red Dot Ag/AgCl surface electrodes placed over four dominant-forearm muscles (`EMG_CH1`..`EMG_CH4`).
-- **Units**: Source raw `.mat` signals (stored in millivolts, `units = "mV"`) were multiplied by `1e-3` to Volts for 24-bit BDF storage.
+- **Units & Export Filtering Header**: Source raw `.mat`/`.csv` signals (exported in millivolts, `units = "mV"`) were scaled by `1e-3` to SI Volts as input to `MNE-BIDS` (`write_raw_bids(..., format="BDF")`), which stores microvolts (`phys_dim = "uV"`, BIOPAC `MP36` `±10 mV` range) inside the 24-bit BDF headers matching `units = "uV"` in `*_channels.tsv`. The BDF header prefiltering string (`HP:0.0Hz LP:1000.0Hz N:50.0Hz`) is an MNE-BIDS export placeholder reflecting `PowerLineFrequency = 50 Hz` and DC-to-Nyquist bounds rather than an applied filter; `HardwareFilters = "n/a"`, `SoftwareFilters = "n/a"`, and `low_cutoff = "n/a"` / `high_cutoff = "n/a"` in `*_channels.tsv` reflect unfiltered raw signals (the paper's `5–500 Hz` bandpass and `50 Hz` notch filter were only applied to the omitted `*_filtered` files).
 - **Events**: Each 640-second recording comprises 5 cycles starting at `4, 138, 272, 406, 540 s` (104 s active cycle + 30 s inter-cycle rest), with 10 gestures spaced every `10 s` (`duration = 6.0 s`): `rest`, `extension`, `flexion`, `ulnar_deviation`, `radial_deviation`, `grip`, `abduction`, `adduction`, `supination`, and `pronation`.
 
 ## Ethics and Source Links

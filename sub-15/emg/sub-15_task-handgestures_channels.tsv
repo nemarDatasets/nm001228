@@ -1,5 +1,5 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-EMG_CH1	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_CH2	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_CH3	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
-EMG_CH4	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+EMG_CH1	EMG	uV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+EMG_CH2	EMG	uV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+EMG_CH3	EMG	uV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a
+EMG_CH4	EMG	uV	n/a	n/a	ElectroMyoGram	2000.0	good	n/a

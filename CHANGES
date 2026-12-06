@@ -1,2 +1,4 @@
+1.0.1 2026-12-06
+  - Align *_channels.tsv units to 'uV' (matching BDF header phys_dim='uV') and clear MNE-BIDS DC/Nyquist cutoff placeholders ('n/a'), with corresponding clarification in README.md.
 1.0.0 2026-12-06
   - Initial BIDS-EMG conversion (BDF, 40 participants, 2000 Hz 4-channel forearm sEMG with 50 annotated hand-gesture trials per participant) from Mendeley Data v2 (10.17632/ckwc76xr2z.2).
