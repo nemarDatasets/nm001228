@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset for multi-channel surface electromyography (sEMG) signals of hand gestures",
+  "description": "This dataset contains continuous 4-channel surface electromyography (sEMG) recordings at 2000 Hz from the dominant forearm of 40 healthy adults (20 female, 20 male). Each participant performed five cycles of 10 hand and wrist gestures, giving 50 annotated 6-second trials per participant. The recordings are converted to BIDS-EMG (BDF format) from the original Mendeley Data release and include demographic metadata and gesture event annotations.",
+  "methods_description": "sEMG was recorded with a 4-channel BIOPAC MP36 acquisition unit at 2000 Hz using SS2LB shielded bipolar leads and disposable Ag/AgCl surface electrodes over four dominant-forearm muscles. Each 640 s recording has five cycles of ten gestures (rest, extension, flexion, ulnar deviation, radial deviation, grip, abduction, adduction, supination, pronation), each lasting 6 s and spaced 10 s apart. Raw signals were converted from mV to volts and exported to BDF with MNE-BIDS; no filtering was applied to the raw data.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Mehmet Akif Ozdemir": {
       "orcid": "0000-0002-8758-113X"
@@ -13,6 +18,28 @@
       "orcid": "0000-0001-8894-5794"
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "forearm muscles"
+    },
+    {
+      "term": "BIDS-EMG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/ckwc76xr2z.2",
@@ -35,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset for multi-channel surface electromyography (sEMG) signals of hand gestures",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "587 MB (42 files)"
   ],
@@ -53,29 +77,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Continuous 4-channel surface electromyography (sEMG) recordings at 2000 Hz from the dominant forearm of 40 healthy adults (20 female, 20 male) performing five cycles of 10 hand and wrist gestures. Each participant has 50 annotated 6-second gesture trials, and demographic metadata are included. The data are converted to BIDS-EMG from the Mendeley Data release and support gesture recognition and myoelectric control research.",
-  "methods_description": "Signals were recorded with a 4-channel BIOPAC MP36 acquisition unit and SS2LB shielded bipolar leads. Disposable Ag/AgCl surface electrodes were placed over four dominant-forearm muscles. Each 640 s recording has five cycles of 10 gestures (rest, extension, flexion, ulnar deviation, radial deviation, grip, abduction, adduction, supination, pronation), with gestures spaced every 10 s and lasting 6 s. Source signals in millivolts were converted to volts and stored as 24-bit BDF.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "surface EMG"
-    },
-    {
-      "term": "hand gestures"
-    },
-    {
-      "term": "gesture recognition"
-    },
-    {
-      "term": "forearm muscles"
-    },
-    {
-      "term": "BIDS-EMG"
-    }
-  ],
-  "source_hash": "3f1928c17b34f29bf6989a9750dd5cee757533ca59f68e8e06dce39dbde696f5"
+  "source_hash": "dcb3f3b60215f0fa347ebfb2775ab7d51d0841cce8626569fb98136c612aa610"
 }
