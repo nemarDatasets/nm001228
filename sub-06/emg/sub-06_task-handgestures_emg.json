@@ -1,0 +1,23 @@
+{
+  "TaskName": "Hand Gestures",
+  "Manufacturer": "BIOPAC Systems, Inc.",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 639.9995,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Four bipolar 3M Red Dot Ag/AgCl surface electrode pairs placed over dominant forearm muscles using SS2LB lead sets and BIOPAC GEL1.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Five cycles of 10 forearm/hand gestures (6 s hold per gesture, 640 s continuous recording per participant).",
+  "ManufacturersModelName": "MP36",
+  "HardwareFilters": "n/a",
+  "InstitutionName": "Izmir Katip Celebi University"
+}

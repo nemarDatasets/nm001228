@@ -1,0 +1,28 @@
+{
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "weight_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "height_cm": {
+    "Description": "Body height",
+    "Units": "cm"
+  },
+  "handedness": {
+    "Description": "Dominant forearm recorded",
+    "Levels": {
+      "R": "Right",
+      "L": "Left"
+    }
+  }
+}

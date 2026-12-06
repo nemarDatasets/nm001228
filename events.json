@@ -1,0 +1,31 @@
+{
+  "onset": {
+    "Description": "Gesture cue onset relative to start of continuous 640 s recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Active gesture hold window duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Performed hand/wrist gesture",
+    "Levels": {
+      "rest": "Neutral resting hand posture",
+      "extension": "Wrist extension",
+      "flexion": "Wrist flexion",
+      "ulnar_deviation": "Wrist ulnar deviation",
+      "radial_deviation": "Wrist radial deviation",
+      "grip": "Hand grip",
+      "abduction": "Abduction of all fingers",
+      "adduction": "Adduction of all fingers",
+      "supination": "Forearm supination",
+      "pronation": "Forearm pronation"
+    }
+  },
+  "cycle_number": {
+    "Description": "1-based repetition cycle index (1 through 5)"
+  },
+  "gesture_code": {
+    "Description": "Upstream integer gesture code (0 through 9)"
+  }
+}
