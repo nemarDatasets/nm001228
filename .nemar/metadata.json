@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mehmet Akif Ozdemir": {
+      "orcid": "0000-0002-8758-113X"
+    },
+    "Deniz Hande Kisa": {
+      "orcid": "0000-0002-5882-0605"
+    },
+    "Onan Guren": {},
+    "Aydin Akan": {
+      "orcid": "0000-0001-8894-5794"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/ckwc76xr2z.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.dib.2022.107921",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001228",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001228",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset for multi-channel surface electromyography (sEMG) signals of hand gestures",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "587 MB (42 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Continuous 4-channel surface electromyography (sEMG) recordings at 2000 Hz from the dominant forearm of 40 healthy adults (20 female, 20 male) performing five cycles of 10 hand and wrist gestures. Each participant has 50 annotated 6-second gesture trials, and demographic metadata are included. The data are converted to BIDS-EMG from the Mendeley Data release and support gesture recognition and myoelectric control research.",
+  "methods_description": "Signals were recorded with a 4-channel BIOPAC MP36 acquisition unit and SS2LB shielded bipolar leads. Disposable Ag/AgCl surface electrodes were placed over four dominant-forearm muscles. Each 640 s recording has five cycles of 10 gestures (rest, extension, flexion, ulnar deviation, radial deviation, grip, abduction, adduction, supination, pronation), with gestures spaced every 10 s and lasting 6 s. Source signals in millivolts were converted to volts and stored as 24-bit BDF.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "forearm muscles"
+    },
+    {
+      "term": "BIDS-EMG"
+    }
+  ],
+  "source_hash": "3f1928c17b34f29bf6989a9750dd5cee757533ca59f68e8e06dce39dbde696f5"
+}
