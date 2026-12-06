@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001228-blue)](https://doi.org/10.82901/nemar.nm001228)
+
 # Dataset for multi-channel surface electromyography (sEMG) signals of hand gestures
 
 ## Overview
